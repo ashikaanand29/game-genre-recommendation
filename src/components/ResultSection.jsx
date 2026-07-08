@@ -82,25 +82,11 @@ export default function ResultSection({ answers, allAnswered }) {
                 See more {genre} games on Steam →
               </a>
             </div>
-
-            <a
-              href={info?.steamUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="link-cursor-wrap"
-              style={pctStyle(LAYOUT.sec4.cursor_link)}
-            >
-              <img src={ASSETS.cursor_link} alt="Click to see games on Steam" draggable={false} />
-            </a>
           </div>
         </>
       )}
     </section>
   );
-}
-
-function pctStyle([left, top, width, height]) {
-  return { left: `${left}%`, top: `${top}%`, width: `${width}%`, height: `${height}%` };
 }
 
 function resultsLabelStyle() {
